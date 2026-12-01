@@ -46,7 +46,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2882](https://github.com/bcgov/nr-spar/pull/2882) in [bcgov/nr-spar](https://github.com/bcgov/nr-spar)
+1. 🗣 Commented on [#2793](https://github.com/bcgov/nr-spar/issues/2793#issuecomment-7296740628) in [bcgov/nr-spar](https://github.com/bcgov/nr-spar)
 <!--END_SECTION:activity-->
 
 </details>
