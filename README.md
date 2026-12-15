@@ -46,7 +46,7 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2793](https://github.com/bcgov/nr-spar/issues/2793#issuecomment-7296740628) in [bcgov/nr-spar](https://github.com/bcgov/nr-spar)
+1. ℹ️ Reopened PR [#2907](https://github.com/bcgov/nr-spar/pull/2907) in [bcgov/nr-spar](https://github.com/bcgov/nr-spar)
 <!--END_SECTION:activity-->
 
 </details>
